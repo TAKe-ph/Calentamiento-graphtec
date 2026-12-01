@@ -2,7 +2,7 @@
 
 App web para los ensayos de calentamiento con el registrador Graphtec GL840. Lee los CSV del Graphtec, aplica la corrección de temperatura y genera un solo Excel con la hoja de resumen y una hoja por ensayo con su gráfica.
 
-**Abrir la app:** https://take-ph.github.io/calentamiento-graphtec/
+**Abrir la app:** https://take-ph.github.io/Calentamiento-graphtec/
 
 Todo se procesa en el navegador: los CSV y los Excel no se suben a ningún servidor.
 
